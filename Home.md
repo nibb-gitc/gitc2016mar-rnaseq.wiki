@@ -32,7 +32,14 @@
 
 ### Errata
 
-## Web links
+## 参考
+
+### UNIX/R 入門
+
+  * [NIBB GI トレーニングコース 2016春 準備編](https://github.com/nibb-unix/gitc2016a-unixr/wiki)
+
+
+### Web links
 
 NGS Informatics
 * [samtools] (http://samtools.sourceforge.net/)
@@ -56,7 +63,7 @@ Programing
 * [BioPerl] (http://www.bioperl.org/wiki/Main_Page)
 * [BioPython] (http://biopython.org/wiki/Main_Page)
 
-## 参考図書
+### 参考図書
 
 自習による発展学習の参考に。
 
