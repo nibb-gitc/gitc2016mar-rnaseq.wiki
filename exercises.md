@@ -2,9 +2,9 @@
 
 * [[ex1]] -- genome-based mapping using tophat
 * [[ex2]] -- transcript-based mapping using bowtie2
-* [[ex3]] -- data import and visualization
-* [[ex4]] -- MA plot
-* [[ex5]] -- edgeR
+* [ex3](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/ex3) -- data import and visualization
+* [ex4](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/ex4) -- MA plot
+* [ex5](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/ex5) -- edgeR
 * [[ex6]] -- clustering and PCA
 * [[ex7]] -- clustering
 
