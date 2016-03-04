@@ -27,7 +27,8 @@ etec_bowtie2_sorted.bam および etec_bowtie2_sorted.bam.bai は、 etec_bowtie
 | ETEC_chr        |  4518271-4522299 |    rpoB      |
 
 ##### * ex8-4) 
-samtools tview で 8-3) の表にある rpoB の開始位置にジャンプして付近を見てみよう
+`samtools tview etec_bowtie2_sorted.bam`
+コマンドで 8-3) の表にある rpoB の開始位置にジャンプして付近を見てみよう
 
 ##### ex8-5)
 etec_bowtie2_sorted.bam から、ペアが存在して両方ともマップされていないリードを抽出して数を数えよ
