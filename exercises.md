@@ -6,6 +6,7 @@
 * [ex4](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/ex4) -- MA plot
 * [ex5](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/ex5) -- edgeR
 * [[ex6]] -- clustering and PCA
+* [[ex7]] -- read pre-processing
 
 ## 実戦演習
 
