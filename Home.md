@@ -28,7 +28,7 @@
 
 ### 練習問題・実戦演習
 
-* under construction
+* [[exercises]]
 
 ### Errata
 
