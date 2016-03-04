@@ -1,0 +1,1 @@
+２つのリードファイル etec_1.fq, etec_2.fqを、それぞれ single end readのデータと見なして、bowtie2でetec をリファレンスとしてマッピングし、結果をファイルetec_bowtie2_single.sam に出力せよ。その際、リードファイルはカンマ区切りで複数指定できることを使え。出力ファイルの行数を、etec_bowtie2.samと比較せよ。また、それぞれのファイルの先頭20行をheadで出力し、比較せよ。
