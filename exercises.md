@@ -12,4 +12,4 @@
 ## 実戦演習
 
 * [[case1]] -- genome-based RNA-seq analysis (TopHat/Cufflinks workflow)
-* [case2](https://github.com/nibb-gitc/gitc2015a-rnaseq/wiki/case2) -- de novo RNA-seq (Trinity/eXpress/edgeR workflow)
+* [[case2]] -- de novo RNA-seq (Trinity/eXpress/edgeR workflow)
