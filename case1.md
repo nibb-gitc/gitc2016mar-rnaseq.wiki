@@ -215,10 +215,6 @@ Excelのソート機能、フィルター機能を活用しよう。
 例）正規表現を用いたsed等を活用することでファイル名を取り出すことができる。以下のスクリプトで実行フォルダー内にあるfastqのpaired endのデータをcutadapt -> tophat -> cufflinksの順で解析できる。
 
 ~~~
-export PATH=/home/kyamaguc/bin/bowtie2-2.2.7:$PATH
-export PATH=/home/kyamaguc/bin/tophat-2.1.1.Linux_x86_64:$PATH
-export PATH=/home/kyamaguc/bin/cufflinks-2.2.1.Linux_x86_64:$PATH
-
 UNIV_ADAPTER_COMP=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT
 IDX_CONS=AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC
 QV=30
@@ -230,8 +226,6 @@ GTF=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Annotation/Genes/g
 BOWTIE2INDEX=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Sequence/Bowtie2Index/genome
 FASTA=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Sequence/Bowtie2Index/genome.fa
 
-
-
 for j in *_R1.fastq.gz
 
 do
@@ -241,13 +235,10 @@ k=`echo $j|sed -e 's/_R1.*//'`
 INPUT1=$k\_R1.fastq.gz
 INPUT2=$k\_R2.fastq.gz
 
-echo $INPUT1
-echo $INPUT2
-
 OUTPUT1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq.gz
 OUTPUT2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq.gz
 
-~/.local/bin/cutadapt \
+cutadapt \
 -q $QV \
 -O $O \
 -a $IDX_CONS \
