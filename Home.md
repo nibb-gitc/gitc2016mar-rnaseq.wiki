@@ -17,8 +17,8 @@
 
 ### 講義資料
 
-* [講義テキスト（PDF完全版）] coming soon
-* [練習問題集（PDF完全版）] coming soon
+* [講義テキスト（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_textbook.pdf)
+* [練習問題集（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_practice.pdf) 
 
 以下の補足資料は環境を整える際に参考になるでしょう。
 
