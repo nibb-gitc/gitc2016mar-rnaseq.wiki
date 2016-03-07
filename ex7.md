@@ -77,8 +77,8 @@ do \
 INPUT1=$k\_R1.fastq \
 INPUT2=$k\_R2.fastq \
 
-OUTPUT1=trim_$INPUT1\.fastq \
-OUTPUT2=trim_$INPUT2\.fastq \
+OUTPUT1=trim_$INPUT1 \
+OUTPUT2=trim_$INPUT2 \
 
 cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
