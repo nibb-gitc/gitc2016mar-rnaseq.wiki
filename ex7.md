@@ -76,11 +76,11 @@ for k in {2D_rep1,2D_rep2,2D_rep3}
 
 do
 
-INPUT1=$k\_R1.fastq.gz
-INPUT2=$k\_R2.fastq.gz
+INPUT1=$k\_R1.fastq
+INPUT2=$k\_R2.fastq
 
-OUTPUT1=trim_$INPUT1\.fastq.gz
-OUTPUT2=trim_$INPUT2\.fastq.gz
+OUTPUT1=trim_$INPUT1\.fastq
+OUTPUT2=trim_$INPUT2\.fastq
 
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
