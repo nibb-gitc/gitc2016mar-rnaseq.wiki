@@ -43,7 +43,7 @@ $ cd top_cuff
 
 ### Sequence reads
 
-''less'' などのコマンドで、 2D_1_R1.fastq の内容を確認する。
+''less'' などのコマンドで、 2D_ref1_R1.fastq の内容を確認する。
 
 注）Pre-processing済みであることが分かる。
 
@@ -212,7 +212,7 @@ Excelのソート機能、フィルター機能を活用しよう。
 
 解析をできる限り自動化できるよう、シェルスクリプトを考えよう。
 
-例）正規表現を用いたsed等を活用することでファイル名を取り出すことができる。以下のスクリプトで実行フォルダー内にあるfastqのpaired endのデータをcutadapt -> tophat -> cufflinksの順で解析できる。
+例）正規表現を用いたsed等を活用することでファイル名を取り出すことができる。以下のスクリプトで実行フォルダー内にあるfastqのpaired endのデータをcutadapt -> tophat -> cufflinksの順で解析できる。繰り返し作業となる部分はこのように進め、over nightで実行すれば良い。
 
 ~~~
 UNIV_ADAPTER_COMP=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT
