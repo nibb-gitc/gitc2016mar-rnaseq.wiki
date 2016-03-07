@@ -3,6 +3,8 @@
 paired endとしてのトリミングと、single readとしてのトリミングを試し、
 両者のread数を比較してみよう。
 
+
+## 
 KY/crude_fastq下に生のfastqファイルがあるので、
 
 single readの場合
