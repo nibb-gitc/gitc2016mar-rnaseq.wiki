@@ -77,6 +77,9 @@ do \
 INPUT1=$k\_R1.fastq \
 INPUT2=$k\_R2.fastq \
 
+echo $input1 \
+echo $input2 \
+
 OUTPUT1=trim_$INPUT1 \
 OUTPUT2=trim_$INPUT2 \
 
