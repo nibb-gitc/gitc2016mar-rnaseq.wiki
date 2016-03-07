@@ -1,4 +1,4 @@
-# ex1: TopHat
+# ex1: genome-based mapping using topha
 
 キイロショウジョウバエ Drosophila melanogaster のRNA-seqを行った。ライブラリは2種類。それぞれsingle end（インサートの片側だけ読む）で75bpシークエンスした。10万リード得られた。これらのリードをD. melanogasterのゲノムにマッピングしたい。TopHatを用いてsplice-awareなマッピングを行う。
 
@@ -60,7 +60,7 @@ TopHatを実行。
 
 まず、C1_10k_Read1.fq　をマッピングしよう。
 
-```sh
+```
 $ tophat -p 4 -G genes.gtf  -o C1_tophat_out  genome  read.fq
 ```
 上のコマンドが基本形（そのままコピペしても動かない）。genes.gtf, genome, read.fq の部分には適切なファイル名等をいれて実行しよう。以下を参考にしてほしい。
