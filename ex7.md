@@ -89,6 +89,8 @@ $ cutadapt \
 -o $output1 \
 -p $output2 \
 $input1 \
-$input2
+$input2 \
+
+done
 ~~~
 
