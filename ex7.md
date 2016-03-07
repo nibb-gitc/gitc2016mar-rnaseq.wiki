@@ -4,8 +4,16 @@ paired endとしてのトリミングと、single readとしてのトリミン�
 両者のread数を比較してみよう。
 
 
+## Data
 
-KY/crude_fastq下に生のfastqファイルがあるので、
+データファイルは、~/data/KY 以下に保存してある。
+
+Input reads
+
+* 2D_rep1_R1.fasta
+* 2D_rep1_R2.fasta
+
+##
 
 single readの場合
 ~~~
