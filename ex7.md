@@ -67,32 +67,33 @@ Paired readでのcutadaptでは、
 
 2.
 スクリプトで連続的にcutadaptにかけてみよう
-
-
 ~~~
-for k in {2D_rep1,2D_rep2,2D_rep3} \
+for k in {2D_rep1,2D_rep2,2D_rep3}
 
-do \
+do
 
-INPUT1=$k\_R1.fastq \
-INPUT2=$k\_R2.fastq \
+INPUT1=$k\_R1.fastq
+INPUT2=$k\_R2.fastq
 
-echo $input1 \
-echo $input2 \
+echo $INPUT1
+echo $INPUT2
 
-OUTPUT1=trim_$INPUT1 \
-OUTPUT2=trim_$INPUT2 \
+OUTPUT1=trim_$INPUT1
+OUTPUT2=trim_$INPUT2
+
+echo $OUTPUT1
+echo $OUTPUT2
 
 cutadapt \
--a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
+-a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
 -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATC \
 -q 20 \
 -O 5 \
 --minimum-length 50 \
--o $output1 \
--p $output2 \
-$input1 \
-$input2 \
+-o $OUTPUT1 \
+-p $OUTPUT2 \
+$INPUT1 \
+$INPUT2
 
 done
 ~~~
