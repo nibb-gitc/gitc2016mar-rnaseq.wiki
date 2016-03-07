@@ -3,7 +3,7 @@
 
 de novo assembly and differential expression analysis
 
-updated: September 5, 2015
+updated: March 7, 2015
 
 Copyright: Shuji Shigenobu <shige@nibb.ac.jp> (NIBB)
 
@@ -205,8 +205,12 @@ $ruby merge_express_result.rb D1 D2 D3 L1 L2 L3 > eXpress_est_count_merged.txt
 
 > category <- c("D", "D", "D", "L", "L", "L")
 
-> D <- DGEList(dat, group=group)           # import table into edgeR
+> D <- DGEList(dat, group=category)           # import table into edgeR
+```
 
+## TMM normalization
+
+```
 > D <- calcNormFactors(D, method="TMM")    # TMM normalization
 
 > D$samples                                
@@ -217,12 +221,7 @@ D3     D   410178    0.8524095
 L1     L   455588    0.9706589
 L2     L   378548    1.0408683
 L3     L   349357    1.1868267
-```
 
-
-## TMM normalization
-
-```
 # dump normalized count data
 > D.cpm.tmm <- cpm(D, normalized.lib.size=T)
 > write.table(D.cpm.tmm, file="cpm.tmm.txt", sep="\t", quote=F)
