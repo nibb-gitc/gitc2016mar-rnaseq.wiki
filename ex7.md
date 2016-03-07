@@ -1,4 +1,5 @@
-1. Cutadaptを用いてpaired-endのtest data のアダプタートリミングをせよ。
+1.
+Cutadaptを用いてpaired-endのtest data のアダプタートリミングをせよ。
 
 paired endとしてのトリミングと、single readとしてのトリミングを試し、
 両者のread数を比較してみよう。
@@ -64,7 +65,8 @@ Paired readでのcutadaptでは、
 ~~~
 
 
-3. スクリプトで連続的にcutadaptにかけてみよう
+2.
+スクリプトで連続的にcutadaptにかけてみよう
 
 
 ~~~
