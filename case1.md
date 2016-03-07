@@ -55,12 +55,12 @@ TopHatを実行。
 
 
 
-2D_1_R1.fastq
+2D_rep1_R1.fastq
 
-2D_1_R2.fastq
+2D_rep1_R2.fastq
 
 ```
-$ tophat -p 4 -G genes.gtf  -o 2D_1 genome.fa 2D_1_R1.fastq 2D_1_R2.fastq
+$ tophat -p 4 -G genes.gtf  -o 2D_1 genome.fa 2D_rep1_R1.fastq 2D_rep1_R2.fastq
 ```
 
 *-p は使うCPU coreを指定するオプション。使用するコンピュータのスペックに合わせて。
@@ -154,17 +154,17 @@ drwxr-xr-x  30 kyamaguc  staff      1020  3  2 17:14 logs
 ```
 新たにgenges.fpkm_tracking, isoforms.fpkm_trackingなどのファイルができている。
 
-これらを他（2D_2, 2D_3, 2D2L_1, 2D2L_2, 2D2L_3）を含めて、全6sampleに関して行う。
+これらを他（2D_rep1, 2D_rep2, 2D_rep3, 2D2L_rep1, 2D2L_rep2, 2D2L_rep3）を含めて、全6sampleに関して行う。
 
 ## Run cuffmerge
 mergeするgtfファイルリストassemble.txtを作成する。以下を参考に自分のマシンに対応したパスで指定
 ```
-~/top_cuff/2D_1/transcripts.gtf
-~/top_cuff/2D_2/transcripts.gtf
-~/top_cuff/2D_3/transcripts.gtf
-~/top_cuff/2D2L_1/transcripts.gtf
-~/top_cuff/2D2L_2/transcripts.gtf
-~/top_cuff/2D2L_3/transcripts.gtf
+~/top_cuff/2D_rep1/transcripts.gtf
+~/top_cuff/2D_rep2/transcripts.gtf
+~/top_cuff/2D_rep3/transcripts.gtf
+~/top_cuff/2D2L_rep1/transcripts.gtf
+~/top_cuff/2D2L_rep2/transcripts.gtf
+~/top_cuff/2D2L_rep3/transcripts.gtf
 ```
 
 cuffmergeを実行
@@ -206,11 +206,16 @@ Excelのソート機能、フィルター機能を活用しよう。
 
 ### Q: Scatter plot やMA plotを書いてみよう
 
-### Q: 簡易スクリプトを用いてデータ抽出しよう
+### Q: テキスト　p.xxxを参考にスクリプトを用いてデータ抽出しよう
 
 ### Q: 解析の自動化
 
 解析をできる限り自動化できるよう、シェルスクリプトを考えよう。
+
+例）正規表現を用いたsed等を活用することでファイル名を取り出すことができる。以下のスクリプトで実行フォルダー内にあるfastqのpaired endのデータをcutadapt -> tophat -> cufflinksの順で解析できる。
+~~~
+
+
 
 ## Links
 
