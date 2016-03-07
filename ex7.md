@@ -13,7 +13,7 @@ Input reads
 * 2D_rep1_R1.fasta
 * 2D_rep1_R2.fasta
 
-##
+## Run cutadapt
 
 single readの場合
 ~~~
@@ -34,7 +34,8 @@ $ cutadapt \
 2D_rep1_R2.fasta
 ~~~
 
-wcを使って行数を確認
+## bwcを使って行数を確認
+
 ~~~
 wc single_trim_2D_rep1_R1.fastq
 
