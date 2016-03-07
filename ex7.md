@@ -23,7 +23,7 @@ $ cutadapt \
 -O 5 \
 --minimum-length 50 \
 -o single_trim_2D_rep1_R1.fastq \
-2D_rep1_R1.fasta
+2D_rep1_R1.fastq
 ~~~
 
 paired readの場合
@@ -36,8 +36,8 @@ $ cutadapt \
 --minimum-length 50 \
 -o pair_trim_2D_rep1_R1.fastq \
 -p pair_trim_2D_rep1_R2.fastq \
-2D_rep1_R1.fasta \
-2D_rep1_R2.fasta
+2D_rep1_R1.fastq \
+2D_rep1_R2.fastq
 ~~~
 
 ## wcを使って行数を確認
