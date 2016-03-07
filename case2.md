@@ -183,7 +183,7 @@ $ruby merge_express_result.rb D1 D2 D3 L1 L2 L3 > eXpress_est_count_merged.txt
 
 以下、R環境で。
 
-```
+```R
 > dat <- read.delim("eXpress_est_count_merged.txt", comment.char="#", row.name=1)
 
 (example of scatter plot)
@@ -200,7 +200,7 @@ $ruby merge_express_result.rb D1 D2 D3 L1 L2 L3 > eXpress_est_count_merged.txt
 
 ## edgeR: data import
 
-```
+```R
 > library(edgeR)
 
 > category <- c("D", "D", "D", "L", "L", "L")
@@ -210,7 +210,7 @@ $ruby merge_express_result.rb D1 D2 D3 L1 L2 L3 > eXpress_est_count_merged.txt
 
 ## TMM normalization
 
-```
+```R
 > D <- calcNormFactors(D, method="TMM")    # TMM normalization
 
 > D$samples                                
@@ -229,7 +229,7 @@ L3     L   349357    1.1868267
 
 ## Differential expression analysis
 
-```
+```R
 >D <- estimateCommonDisp(D)                # estimate common dispersion
 > D$common.dispersion
 [1] 0.05574236
@@ -243,7 +243,7 @@ L3     L   349357    1.1868267
 >topTags(de)                               # view the most significant genes
 ```
 
-```
+```R
 # dump DE analysis result
 > de.sorted <- topTags(de, n=nrow(de$table))
 > write.table(de.sorted$table, "de.txt", sep="\t", quote=F)
@@ -253,13 +253,13 @@ L3     L   349357    1.1868267
 
 有意に発現変動している遺伝子はいくつあるのか。例えば、Lで高発現し (logFC > 0)、FDR < 0.01 の遺伝子の数は、以下で求められる。
 
-```
+```R
 > sum(de.sorted$table$FDR<0.01 & de.sorted$table$logFC > 0)
 ```
 
 これに答えるためには、edgeRの command `decideTestsDGE`も便利。
 
-```
+```R
 使い方例
 > summary(decideTestsDGE(de, p.value=0.05))
    [,1] 
@@ -277,7 +277,7 @@ plotSmear(D, de.tags=de.names)
 
 MDS plotを行なうと、ライブラリ間の発現パターンの類似性をおおざっぱにとらえることができる。
 
-```
+```R
 plotMDS(D)
 ```
 
