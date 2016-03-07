@@ -1,4 +1,4 @@
-# ex1: genome-based mapping using topha
+# ex1: genome-based mapping using tophat
 
 キイロショウジョウバエ Drosophila melanogaster のRNA-seqを行った。ライブラリは2種類。それぞれsingle end（インサートの片側だけ読む）で75bpシークエンスした。10万リード得られた。これらのリードをD. melanogasterのゲノムにマッピングしたい。TopHatを用いてsplice-awareなマッピングを行う。
 
