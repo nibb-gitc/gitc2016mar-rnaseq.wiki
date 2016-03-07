@@ -4,14 +4,14 @@ paired endとしてのトリミングと、single readとしてのトリミン�
 両者のread数を比較してみよう。
 
 
-## 
+
 KY/crude_fastq下に生のfastqファイルがあるので、
 
 single readの場合
 ~~~
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
--o trim_2D_rep1_R1.fastq \
+-o single_trim_2D_rep1_R1.fastq \
 2D_rep1_R1.fasta
 ~~~
 
@@ -20,14 +20,20 @@ paired readの場合
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
 -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATC
--o trim_2D_rep1_R1.fastq \
--p trim_2D_rep1_R2.fastq \
+-o pair_trim_2D_rep1_R1.fastq \
+-p pair_trim_2D_rep1_R2.fastq \
 2D_rep1_R1.fasta \
 2D_rep1_R2.fasta
 ~~~
 
+wcを使って行数を確認
+~~~
+wc single_trim_2D_rep1_R1.fastq
 
+wc pair_trim_2D_rep1_R1.fastq
+wc pair_trim_2D_rep1_R２.fastq
 
+~~~
 
 
 2. スクリプトで連続的にcutadaptにかけてみよう
