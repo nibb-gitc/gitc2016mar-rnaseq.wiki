@@ -19,7 +19,7 @@ single readの場合
 ~~~
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
--QV 20 \
+-q 20 \
 -O 5 \
 --minimum-length 50 \
 -o single_trim_2D_rep1_R1.fastq \
@@ -53,10 +53,11 @@ fastqファイルは1read4行なので
 
 
 $ wc pair_trim_2D_rep1_R1.fastq
-  310532   388165 16164732 2D_rep1_R1.fastq
+ 314816   393520 16393070 pair_trim_2D_rep1_R1.fastq
 
 $ wc pair_trim_2D_rep1_R2.fastq
-  310532   388165 16164732 2D_rep1_R2.fastq
+ 314816   393520 16393070 pair_trim_2D_rep1_R2.fastq
+
 
 100,000 readが77,633 readになっているのが分かる。
 ~~~
