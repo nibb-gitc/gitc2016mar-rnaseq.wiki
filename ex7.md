@@ -40,7 +40,7 @@ $ cutadapt \
 2D_rep1_R2.fastq
 ~~~
 
-## wcを使って行数を確認
+## wcコマンドを使って行数を確認
 
 ~~~
 $ wc 2D_rep1_R1.fastq
@@ -50,7 +50,8 @@ $ wc single_trim_2D_rep1_R1.fastq
  315412   394265 16423520 single_trim_2D_rep1_R1.fastq
 
 fastqファイルは1read4行なので
-
+Single readでのcutadaptでは、
+100,000readsが78,853readsになったことが分かる。
 
 $ wc pair_trim_2D_rep1_R1.fastq
  314816   393520 16393070 pair_trim_2D_rep1_R1.fastq
@@ -58,10 +59,36 @@ $ wc pair_trim_2D_rep1_R1.fastq
 $ wc pair_trim_2D_rep1_R2.fastq
  314816   393520 16393070 pair_trim_2D_rep1_R2.fastq
 
-
-100,000 readが77,633 readになっているのが分かる。
+Paired readでのcutadaptでは、
+100,000 readが78,704 readsになっているのが分かる。
 ~~~
 
 
 2. スクリプトで連続的にcutadaptにかけてみよう
+
+
+~~~
+
+
+for k in {2D_rep1,2D_rep2,2D_rep3}
+
+do
+
+INPUT1=$k\_R1.fastq.gz
+INPUT2=$k\_R2.fastq.gz
+
+OUTPUT1=trim_$INPUT1\.fastq.gz
+OUTPUT2=trim_$INPUT2\.fastq.gz
+
+$ cutadapt \
+-a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
+-A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATC \
+-q 20 \
+-O 5 \
+--minimum-length 50 \
+-o $output1 \
+-p $output2 \
+$input1 \
+$input2
+~~~
 
