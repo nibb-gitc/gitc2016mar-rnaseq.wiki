@@ -102,7 +102,10 @@ samtools view –f 13 etec_bowtie2_sorted.bam | wc
 ```
 samtools view –F 14 etec_bowtie2_sorted.bam | wc 
 ```
-**only include reads with none of the bits set in INT set in FLAG**
+```
+samtools flags 14  
+ **only include reads with none of the bits set in INT set in FLAG**
+```
 
 「全てのビットが立っていない」ものを選ぶ -F フラグを使う。
 
