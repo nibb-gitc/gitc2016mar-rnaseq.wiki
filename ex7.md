@@ -67,6 +67,8 @@ Paired readでのcutadaptでは、
 
 2.
 スクリプトで連続的にcutadaptにかけてみよう
+
+例）
 ~~~
 for k in {2D_rep1,2D_rep2,2D_rep3}
 
