@@ -19,6 +19,9 @@ single readの場合
 ~~~
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
+-QV 20 \
+-O 5 \
+--minumum-length 50 \
 -o single_trim_2D_rep1_R1.fastq \
 2D_rep1_R1.fasta
 ~~~
@@ -28,20 +31,34 @@ paired readの場合
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
 -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATC
+-QV 20 \
+-O 5 \
+--minumum-length 50 \
 -o pair_trim_2D_rep1_R1.fastq \
 -p pair_trim_2D_rep1_R2.fastq \
 2D_rep1_R1.fasta \
 2D_rep1_R2.fasta
 ~~~
 
-## bwcを使って行数を確認
+## wcを使って行数を確認
 
 ~~~
-wc single_trim_2D_rep1_R1.fastq
+$ wc 2D_rep1_R1.fastq
+  400000   500000 20839499 2D_rep1_R1.fastq
 
-wc pair_trim_2D_rep1_R1.fastq
-wc pair_trim_2D_rep1_R２.fastq
+$ wc single_trim_2D_rep1_R1.fastq
+  310532   388165 16164732 2D_rep1_R1.fastq
 
+fastqファイルは1read4行なので
+
+
+$ wc pair_trim_2D_rep1_R1.fastq
+  310532   388165 16164732 2D_rep1_R1.fastq
+
+$ wc pair_trim_2D_rep1_R2.fastq
+  310532   388165 16164732 2D_rep1_R2.fastq
+
+100,000 readが77,633 readになっているのが分かる。
 ~~~
 
 
