@@ -64,7 +64,7 @@ Paired readでのcutadaptでは、
 ~~~
 
 
-2. スクリプトで連続的にcutadaptにかけてみよう
+3. スクリプトで連続的にcutadaptにかけてみよう
 
 
 ~~~
