@@ -21,7 +21,7 @@ $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
 -QV 20 \
 -O 5 \
---minumum-length 50 \
+--minimum-length 50 \
 -o single_trim_2D_rep1_R1.fastq \
 2D_rep1_R1.fasta
 ~~~
@@ -31,9 +31,9 @@ paired readの場合
 $ cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC  \
 -A AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATC
--QV 20 \
+-q 20 \
 -O 5 \
---minumum-length 50 \
+--minimum-length 50 \
 -o pair_trim_2D_rep1_R1.fastq \
 -p pair_trim_2D_rep1_R2.fastq \
 2D_rep1_R1.fasta \
@@ -47,7 +47,7 @@ $ wc 2D_rep1_R1.fastq
   400000   500000 20839499 2D_rep1_R1.fastq
 
 $ wc single_trim_2D_rep1_R1.fastq
-  310532   388165 16164732 2D_rep1_R1.fastq
+ 315412   394265 16423520 single_trim_2D_rep1_R1.fastq
 
 fastqファイルは1read4行なので
 
