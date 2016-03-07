@@ -213,6 +213,41 @@ Excelのソート機能、フィルター機能を活用しよう。
 解析をできる限り自動化できるよう、シェルスクリプトを考えよう。
 
 例）正規表現を用いたsed等を活用することでファイル名を取り出すことができる。以下のスクリプトで実行フォルダー内にあるfastqのpaired endのデータをcutadapt -> tophat -> cufflinksの順で解析できる。
+
+~~~
+UNIV_ADAPTER_COMP=AGATCGGAAGAGCGTCGTGTAGGGAAAGAGTGTAGATCTCGGTGGTCGCCGTATCATT
+IDX_CONS=AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC
+QV=30
+O=7
+MINCUT=50
+
+for j in *_R1.fastq.gz
+
+do
+
+k=`echo $j|sed -e 's/_R1.*//'`
+
+INPUT1=$k\_R1.fastq.gz
+INPUT2=$k\_R2.fastq.gz
+
+echo $INPUT1
+echo $INPUT2
+
+OUTPUT1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq.gz
+OUTPUT2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq.gz
+
+cutadapt \
+-q $QV \
+-O $O \
+-a $IDX_CONS \
+-A $UNIV_ADAPTER_COMP \
+--minimum-length $MINCUT \
+-o $OUTPUT1 \
+-p $OUTPUT2 \
+$INPUT1 \
+$INPUT2
+
+done
 ~~~
 
 
