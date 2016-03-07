@@ -75,14 +75,8 @@ do
 INPUT1=$k\_R1.fastq
 INPUT2=$k\_R2.fastq
 
-echo $INPUT1
-echo $INPUT2
-
 OUTPUT1=trim_$INPUT1
 OUTPUT2=trim_$INPUT2
-
-echo $OUTPUT1
-echo $OUTPUT2
 
 cutadapt \
 -a AGATCGGAAGAGCACACGTCTGAACTCCAGTCAC \
