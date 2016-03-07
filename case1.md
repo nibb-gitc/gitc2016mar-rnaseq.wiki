@@ -226,17 +226,17 @@ GTF=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Annotation/Genes/g
 BOWTIE2INDEX=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Sequence/Bowtie2Index/genome
 FASTA=/home/kyamaguc/my_ref/Arabidopsis_thaliana/Ensembl/TAIR10/Sequence/Bowtie2Index/genome.fa
 
-for j in *_R1.fastq.gz
+for j in *_R1.fastq
 
 do
 
 k=`echo $j|sed -e 's/_R1.*//'`
 
-INPUT1=$k\_R1.fastq.gz
-INPUT2=$k\_R2.fastq.gz
+INPUT1=$k\_R1.fastq
+INPUT2=$k\_R2.fastq
 
-OUTPUT1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq.gz
-OUTPUT2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq.gz
+OUTPUT1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq
+OUTPUT2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq
 
 cutadapt \
 -q $QV \
@@ -249,8 +249,8 @@ cutadapt \
 $INPUT1 \
 $INPUT2
 
-SEQ1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq.gz
-SEQ2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq.gz
+SEQ1=$INPUT1\.clnq_$QV\_$O\_$MINCUT.fastq
+SEQ2=$INPUT2\.clnq_$QV\_$O\_$MINCUT.fastq
 OUT=$k
 
 tophat \
