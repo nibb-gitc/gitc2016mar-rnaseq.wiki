@@ -60,7 +60,7 @@ TopHatを実行。
 2D_rep1_R2.fastq
 
 ```
-$ tophat -p 4 -G genes.gtf  -o 2D_1 genome.fa 2D_rep1_R1.fastq 2D_rep1_R2.fastq
+$ tophat -p 4 -G genes_chr4.gtf  -o 2D_rep1 genome_chr 2D_rep1_R1.fastq 2D_rep1_R2.fastq
 ```
 
 *-p は使うCPU coreを指定するオプション。使用するコンピュータのスペックに合わせて。
