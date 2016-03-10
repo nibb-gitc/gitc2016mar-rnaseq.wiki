@@ -31,12 +31,7 @@
 * [[exercises]]
 
 ### Errata
-33ページ、上スライド
-
-誤：samtools view -bS etec_bowtie2_sam > ectec_bowtie2.bam
-
-正：samtools view -bS etec_bowtie2_sam > etec_bowtie2.bam
-
+* [[Errata]]
 テキストの修正個所が見つかればここに記します。練習問題はwikiを直接修正します。
 
 ## 参考
