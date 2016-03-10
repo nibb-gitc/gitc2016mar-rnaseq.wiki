@@ -1,10 +1,23 @@
-### 挟んだコマンドを実行する：バッククォート **` `**
-例：
+### 挟んだコマンドを実行する：バッククォート \` \`
+例：現在の日付を表示するコマンドdateの表示をechoに埋め込む
 ```
-date
+$ date
 2016年 3月10日 木曜日 10時05分55秒 JST
-echo "Today is date"
+$ echo "Today is date"
 Today is date
-echo "Today is `date`"
+$ echo "Today is `date`"
 Today is 2016年 3月10日 木曜日 10時07分01秒 JST
+```
+### ファイル名を取得するコマンド：basename
+例1：フルパス付きファイル名からファイル名のみ取得
+```
+$ basename /Users/myid/results/ecoli.sam
+ecoli.sam
+```
+例2：フルパス付きファイル名の末尾から一致する文字列を**削除して**表示
+```
+$ basename /Users/myid/results/ecoli.sam .sam
+ ecoli
+$ basename /Users/myid/results/ecoli.10.sam 0.sam
+ ecoli.1
 ```
