@@ -132,7 +132,7 @@ X:1.14kb 近辺
 ## Run cufflinks
 
 ```
-$ cufflinks -o 2D_1 -G genes.gtf accepted_hits.bam
+$ cufflinks -o 2D_rep1 -G genes_chr4.gtf accepted_hits.bam
 ```
 * tophatと同じフォルダーに出力させておくのが良いだろう。
 
@@ -169,7 +169,7 @@ mergeするgtfファイルリストassemble.txtを作成する。以下を参考
 
 cuffmergeを実行
 ```
-$ cuffmerge -p 4 -s genome.fa -g genes.gtf assemblies.txt
+$ cuffmerge -p 4 -s genome.fa -g genes_chr4.gtf assemblies.txt
 ```
 *genome.fa, genes.gtfはパスを指定すること
 
@@ -181,8 +181,8 @@ less コマンドで確認
 GTFに記載の情報のみの解析なら、Run cufflinks, Run cuffmergeの部分はやる必要はない。
 ```
 cuffdiff -p 4 merged.gtf -o 2D_vs_2D2L \
-~/top_cuff/2D_1/accepted_hits.bam,~/top_cuff/2D_2/accepted_hits.bam,~/top_cuff/2D_3/accepted_hits.bam \
-~/top_cuff/2D2L_1/accepted_hits.bam,~/top_cuff/2D2L_2/accepted_hits.bam,~/top_cuff/2D2L_3/accepted_hits.bam
+~/top_cuff/2D_rep1/accepted_hits.bam,~/top_cuff/2D_rep2/accepted_hits.bam,~/top_cuff/2D_rep3/accepted_hits.bam \
+~/top_cuff/2D2L_rep1/accepted_hits.bam,~/top_cuff/2D2L_rep2/accepted_hits.bam,~/top_cuff/2D2L_rep3/accepted_hits.bam
 ```
 
 2D_vs_2D2L ディレクトリに結果が出力されるので確認してみよう。
