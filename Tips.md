@@ -17,7 +17,7 @@ ecoli.sam
 例2：フルパス付きファイル名の末尾から一致する文字列を**削除して**表示
 ```
 $ basename /Users/myid/results/ecoli.sam .sam
- ecoli
+ecoli
 $ basename /Users/myid/results/ecoli.10.sam 0.sam
- ecoli.1
+ecoli.1
 ```
