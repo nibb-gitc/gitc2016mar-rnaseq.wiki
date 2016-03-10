@@ -100,7 +100,7 @@ samtools view –f 13 etec_bowtie2_sorted.bam | wc
 
 ##### ex8-6)
 ```
-samtools view –F 14 etec_bowtie2_sorted.bam | wc 
+samtools view -f 1 –F 14 etec_bowtie2_sorted.bam | wc 
 ```
 ```
 samtools flags 14  
@@ -113,10 +113,6 @@ samtools flags 14
 
 「ペアが適切にマップされた」-> (2)　のビットが立っていない
 
-* 01000001
-* 01010001
-* 01100001
-* 10100001
-* 10000001
-* 10010001
-* 10110001
+これではシングルリードが混じっていた場合にそれもカウントしてしまう。
+（シングルリードでは「相手もマップされていない」のビットは立たない）
+「ペアが存在し」を確実にするには、「-f 1」を加える
