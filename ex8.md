@@ -92,10 +92,10 @@ ETEC_chr:4518271
 samtools view –f 13 etec_bowtie2_sorted.bam | wc 
 ```
 ペアリードがあり(1)、自身がマップされていない(4)、相手もマップされていない(8)　のフラグは合計13。
-このビット全てが立っているフラグは全て含まれる。矛盾しないフラグは以下の2通り 
-    01001101 77  
-    PAIRED,UNMAP,MUNMAP,READ1  
-    10001101 141  
+このビット全てが立っているフラグは全て含まれる。矛盾しないフラグは以下の2通り  
+    01001101 = 77  
+    PAIRED,UNMAP,MUNMAP,READ1   
+    10001101 = 141  
     PAIRED,UNMAP,MUNMAP,READ2
 
 ##### ex8-6)
