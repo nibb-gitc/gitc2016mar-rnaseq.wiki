@@ -20,9 +20,9 @@
 * [講義テキスト（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_textbook.pdf)
 * [練習問題集（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_practice.pdf) 
 
-以下の補足資料は環境を整える際に参考になるでしょう。
-
-* [UNIX環境構築ガイド] coming soon
+以下の補足資料は環境を整える際に参考になるでしょう。 PDF
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_windows.pdf)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
 
