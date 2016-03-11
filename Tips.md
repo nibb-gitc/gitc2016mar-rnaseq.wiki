@@ -31,7 +31,7 @@ $ basename /Users/myid/results/ecoli.10.sam 0.sam
 ecoli.1
 ```
 
-### バッククォート, basename, for構文 を使って exercises case2 の bowtie2 x 6回 をスクリプトを書かないワンライナーで
+### バッククォート, basename, for構文 を使って exercises case2 の bowtie2 x 6回 を実行
 ```
 $ for i in IlluminaReads/*; do j=`basename $i .fastq`; bowtie2 -x Trinity -U $i -p 8 -a -S $j.sam; done
 ```
