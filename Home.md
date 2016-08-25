@@ -4,40 +4,41 @@
 
 「RNA-seq解析入門」
 
-[公式HP@基生研](http://www.nibb.ac.jp/training/2016-2nd/)
+[公式HP@基生研](http://www.nibb.ac.jp/training/2016-1st/)
 
 ## 宿題
 
 受講生の方は以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
 
-* [[宿題|homework]] (updated Aug 25, 2016)
+* [[宿題|homework]] (updated Feb 27, 2016)
 
 
 ## 講義資料 & 演習課題
 
 ### 講義資料
 
-coming soon
+* [講義テキスト（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_textbook.pdf)
+* [練習問題集（PDF完全版）](https://github.com/nibb-gitc/gitc2016mar-rnaseq/raw/master/textbook/NIBB_GITC2016Mar_RNAseq_practice.pdf) 
 
-以下の補足資料は環境を整える際に参考になるでしょう。 
-
-coming soon
+以下の補足資料は環境を整える際に参考になるでしょう。 PDF
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_osx.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc2016a-unixr/blob/master/documents/unix_env_windows.pdf)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは重信准教授まで (shige@nibb.ac.jp) 
 
 ### 練習問題・実戦演習
 
-* coming soon
+* [[exercises]]
 
 ### Errata
-* 
+* [[Errata]]
 テキストの修正個所が見つかればここに記します。練習問題はwikiを直接修正します。
 
 ## 参考
 
 ### UNIX/R 入門
 
-  * [NIBB GI トレーニングコース 2016秋 準備編](https://github.com/nibb-unix/gitc2016b-unixr/wiki)
+  * [NIBB GI トレーニングコース 2016春 準備編](https://github.com/nibb-unix/gitc2016a-unixr/wiki)
 
 
 ### Web links
@@ -75,9 +76,7 @@ Programing
 Rの基礎とプログラミング技法(丸善出版)  U.リゲス著　石田基広訳  [ISBN: 978-4-621-06131-2]
 
 ## FAQ
-
-coming soon
+[[FAQ]]
 
 ## その他
-
-coming soon
+[[Tips]] updated!
